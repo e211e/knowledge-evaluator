@@ -29,6 +29,12 @@
 
 前 3 维度为门槛项，分数 < 3 直接判定 fail。
 
+## 评估案例
+![入境游案例](https://bee-reg-ab.imagency.cn/p/0fd82a0ad2870c0955ceef8a70906281.png)
+![AI做图案例](https://bee-reg-ab.imagency.cn/p/65fd3268960499c25990af3306c1c25a.png)
+
+
+
 ## 使用方式
 
 在 Agent 中直接安装技能 knowledge-evaluator.skill，对话输入赛道名即可触发。
