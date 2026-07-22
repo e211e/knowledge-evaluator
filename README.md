@@ -31,7 +31,7 @@
 
 ## 使用方式
 
-在 Agent 中安装本技能，对话输入赛道名即可触发。
+在 Agent 中直接安装技能 knowledge-evaluator.skill，对话输入赛道名即可触发。
 
 ## License
 
